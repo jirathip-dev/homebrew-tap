@@ -1,8 +1,8 @@
 cask "anvil" do
   arch arm: "aarch64"
 
-  version "build-1aa3576"
-  sha256 "d6eaef054c95a4e3359d5300a5996d26a6dfad84547776cfc93f6478cc7a8b94"
+  version "build-4662f53"
+  sha256 "27e6e5091085c31110622c207b3e114fdd4f81ce341a85322b0eb3351b840efd"
 
   url "https://github.com/jirathip-dev/anvil-ui/releases/download/#{version}/Anvil-#{version}-#{arch}.dmg"
   name "Anvil"
@@ -10,7 +10,7 @@ cask "anvil" do
   homepage "https://github.com/jirathip-dev/anvil-ui"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Anvil.app"
 
