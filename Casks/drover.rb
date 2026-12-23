@@ -1,9 +1,9 @@
 cask "drover" do
   arch arm: "aarch64"
 
-  # commit: 12e814ab3e50ca88989a0fc9fc335f7f3f7e180a
-  version "build-12e814a"
-  sha256 "716398486b9c08b98a91b8acaf4dbd871bfb4edd7d7663ff2bfa34d5cac3ecf5"
+  # commit: c37e5c262bb7438439e1c56dde1f12355b3db91a
+  version "build-c37e5c2"
+  sha256 "109bbe8e60e8b30b5bbfa61cc1264fd731c5288667263a97fa40ffec6a286d07"
 
   url "https://github.com/jirathip-dev/drover-ui/releases/download/#{version}/Drover-#{version}-#{arch}.dmg"
   name "Drover"
