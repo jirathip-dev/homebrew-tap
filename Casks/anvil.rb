@@ -1,8 +1,8 @@
 cask "anvil" do
   arch arm: "aarch64"
 
-  version "build-2c30985"
-  sha256 "0414a626a1f0db358bd25e2cd69bb7eba47e0c06e2c4989e6d5f8487dce288f3"
+  version "build-0212899"
+  sha256 "8d0345063f2450ba3857c67bf1b5faf05254d526909333c657d44aed68c307c9"
 
   url "https://github.com/jirathip-dev/anvil-ui/releases/download/#{version}/Anvil-#{version}-#{arch}.dmg"
   name "Anvil"
